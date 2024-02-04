@@ -2,25 +2,29 @@ Welcome to the django-ipware wiki!
 
 To raise a PR:
 
-1- Clone the repo on your system
+1. Clone the repo on your system
+```
+git clone git@github.com:un33k/django-ipware.git
+```
 
-```git@github.com:un33k/django-ipware.git```
+2. Make a branch for your fix or enhancement or new feature
+```
+git checkout ci; git merge master; git checkout -b feat/<somename>
+```
 
-2- Make a branch for your fix or enhancement or new feature
+3. Finish your code and test
+```
+python manage.py test
+```
 
-```git checkout ci; git merge master; git checkout -b feat/<somename>```
+4. Verify syntax changes
+```
+bash format.sh
+```
 
-3- Finish your code and test
+5. Commit your code, and push
+```
+git add .; git commit -am "reason of commit"; git push
+```
 
-```python manage.py test```
-
-4- Verify syntax changes
-
-```bash format.sh```
-
-3- Commit your code, and push
-
-```git add .; git commit -am "reason of commit"; git push```
-
-4- Go to github and raise a PR again the CI branch of the main repository
-
+6. Go to GitHub and raise a PR against the CI branch of the main repository
